@@ -1,0 +1,67 @@
+# Emailer Recipients Configuration
+# This file contains the recipient lists for various Zingoy emailers
+#
+# Changes:
+# - Removed: swapnil.bhalerao@paritycube.com (left team)
+# - Removed: subhakanta.nayak@paritycube.com (left team)
+# - Added: sachin.srivastava@paritycube.com
+# - Added: chandra.mouli@paritycube.com
+# - Replaced: veena@paritycube.com with jack.dixon@paritycube.com
+
+default: &default_recipients
+  - sachin.srivastava@paritycube.com
+  - chandra.mouli@paritycube.com
+  - jack.dixon@paritycube.com
+
+# Daily Emailers
+daily_emailers:
+  recipients:
+    <<: *default_recipients
+
+# Weekly Emailers
+weekly_emailers:
+  recipients:
+    <<: *default_recipients
+
+# Monthly Emailers
+monthly_emailers:
+  recipients:
+    <<: *default_recipients
+
+# Zingoy Rupay Card RBI mandate SMS Log (sent every 90 days)
+zingoy_rupay_card_rbi_mandate_sms_log:
+  frequency: 90_days
+  recipients:
+    - sachin.srivastava@paritycube.com
+    - chandra.mouli@paritycube.com
+    - jack.dixon@paritycube.com
+
+# Transaction Reports
+transaction_reports:
+  recipients:
+    <<: *default_recipients
+
+# User Activity Reports
+user_activity_reports:
+  recipients:
+    <<: *default_recipients
+
+# Error/Alert Notifications
+error_notifications:
+  recipients:
+    <<: *default_recipients
+
+# Financial Reports
+financial_reports:
+  recipients:
+    <<: *default_recipients
+
+# Marketing Emailers
+marketing_emailers:
+  recipients:
+    <<: *default_recipients
+
+# Support Notifications
+support_notifications:
+  recipients:
+    <<: *default_recipients
